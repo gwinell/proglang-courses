@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">Сравнение маршрутов из A в D</title>
+<desc id="desc">Таблица из шести маршрутов с подсчитанной длиной. Кратчайший маршрут A—B—C—D равен 7.</desc>
+<rect width="1000" height="590" rx="26" fill="#f7fafc"/>
+<text x="54" y="58" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#13243a">Перебираем маршруты и складываем длины дорог</text>
+<text x="54" y="94" font-family="Arial,sans-serif" font-size="18" fill="#536579">В каждом маршруте от A до D складываем веса всех пройденных рёбер</text>
+<rect x="54" y="125" width="892" height="54" rx="12" fill="#e9eef4"/>
+<text x="82" y="160" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#33465c">МАРШРУТ</text>
+<text x="515" y="160" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#33465c">РАСЧЁТ</text>
+<text x="850" y="160" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#33465c">ДЛИНА</text>
+<g font-family="Arial,sans-serif" font-size="21" fill="#24364b">
+<rect x="54" y="188" width="892" height="54" rx="10" fill="#dff3ea"/>
+<text x="82" y="223" font-weight="700">A → B → C → D</text><text x="515" y="223">2 + 1 + 4</text><text x="875" y="223" font-weight="700" text-anchor="middle" fill="#138a62">7</text>
+<rect x="54" y="250" width="892" height="54" rx="10" fill="#fff"/>
+<text x="82" y="285">A → B → C → E → D</text><text x="515" y="285">2 + 1 + 3 + 3</text><text x="875" y="285" text-anchor="middle">9</text>
+<rect x="54" y="312" width="892" height="54" rx="10" fill="#fff"/>
+<text x="82" y="347">A → C → D</text><text x="515" y="347">4 + 4</text><text x="875" y="347" text-anchor="middle">8</text>
+<rect x="54" y="374" width="892" height="54" rx="10" fill="#fff"/>
+<text x="82" y="409">A → C → E → D</text><text x="515" y="409">4 + 3 + 3</text><text x="875" y="409" text-anchor="middle">10</text>
+<rect x="54" y="436" width="892" height="54" rx="10" fill="#fff"/>
+<text x="82" y="471">A → E → D</text><text x="515" y="471">5 + 3</text><text x="875" y="471" text-anchor="middle">8</text>
+<rect x="54" y="498" width="892" height="54" rx="10" fill="#fff"/>
+<text x="82" y="533">A → E → C → D</text><text x="515" y="533">5 + 3 + 4</text><text x="875" y="533" text-anchor="middle">12</text>
+</g>
+<text x="54" y="578" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#126c4e">Минимум — 7, поэтому ответ: 7</text>
+</svg>
